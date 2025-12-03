@@ -1,0 +1,63 @@
+.title-card{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.title-card h2{
+    
+    margin-bottom: 8px;
+}
+.cards-list{
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    scroll-behavior:contain;
+}
+.cards-list::-webkit-scrollbar{
+    display: none;
+}
+.cards-list img{
+    width: 240px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.cards-list .card{
+    position: relative;
+}
+.cards-list .card p{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+@media (max-width: 800px){
+    .title-card {
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+     .title-card h2{
+        font-size: 20px;
+     }
+    .cards-list p{
+        font-size: 12px;
+    }
+    .title-card img{
+        width: 200px;
+    }
+}
+
+@media (max-width: 500px){
+   
+     .title-card h2{
+        font-size: 15px;
+     }
+    .cards-list p{
+        font-size: 10px;
+    }
+
+    .title-card img{
+        width: 150px;
+    }
+}
